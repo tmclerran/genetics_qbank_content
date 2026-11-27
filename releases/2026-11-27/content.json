@@ -7,11 +7,8 @@
     "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
   "notes": [
-    "First public release (2026-11-27).",
-    "One current approved version per disease card and per question cell.",
-    "Includes 110 questions and 24 disease cards.",
-    "Disease-card figures included only when IP-certified at upload (6 files).",
-    "Dysmorphology stem images remain excluded until rights are cleared.",
+    "Release 2026-11-27: 110 questions, 24 disease cards, and accompanying figures referenced from item metadata.",
+    "One published version per disease card and per question cell (disease + question type).",
     "Licensed CC BY-SA 4.0; see LICENSE.md and ATTRIBUTION.md."
   ],
   "questions": [

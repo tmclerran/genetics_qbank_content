@@ -2,11 +2,11 @@
 
 Genetics QBank is a clinical genetics learning resource created by Timothy James McLerran, DO, with contributions from members of the medical genetics community.
 
-This repository contains published educational materials from Genetics QBank: case-based questions, answer explanations, disease summaries, and associated source and attribution metadata. Disease-card figures are included only when IP-certified at upload. Clinical dysmorphology stem images remain excluded until rights are cleared. Content is developed with AI assistance and reviewed by human reviewers before general release.
+This repository publishes educational materials from Genetics QBank: case-based questions, answer explanations, disease summaries, accompanying figures where included, and attribution metadata. Content is developed with AI assistance and reviewed by human reviewers before release.
 
 ## Current release
 
-**2026-11-27** — 110 questions, 24 disease cards, 6 IP-certified disease-card figures.
+**2026-11-27** — 110 questions, 24 disease cards, and 6 disease-card figures.
 
 - Package: [`releases/2026-11-27/content.json`](releases/2026-11-27/content.json)
 - Figures: [`media/disease_card_figures/`](media/disease_card_figures/)
